@@ -14,9 +14,6 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
   - [Useful resources](#useful-resources)
   - [AI Collaboration](#ai-collaboration)
 - [Author](#author)
-- [Acknowledgments](#acknowledgments)
-
-**Note: Delete this note and update the table of contents based on what sections you keep.**
 
 ## Overview
 
@@ -29,8 +26,8 @@ I built the project using HTML and CSS and used the provided figma design and st
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [https://github.com/mbah-create/qr-code-component](https://github.com/mbah-create/qr-code-component)
+- Live Site URL: [https://github.com/mbah-create/qr-code-component](https://github.com/mbah-create/qr-code-component)
 
 ## My process
 
@@ -41,12 +38,7 @@ I built the project using HTML and CSS and used the provided figma design and st
 - Flexbox
 - Mobile-first workflow
 - Responsive design
-- Google fonts (outfits)
-- [React](https://reactjs.org/) - JS library
-- [Next.js](https://nextjs.org/) - React framework
-- [Styled Components](https://styled-components.com/) - For styles
-
-**Note: These are just examples. Delete this note and replace the list above with your own choices**
+- Google fonts (outfits).
 
 ### What I learned
 
@@ -75,25 +67,16 @@ I want to improve my understanding of flexbox,CSS grid, and responsive design an
 
 ### Useful resources
 
-- [Example resource 1](https://www.example.com) - This helped me for XYZ reason. I really liked this pattern and will use it going forward.
-- [Example resource 2](https://www.example.com) - This is an amazing article which helped me finally understand XYZ. I'd recommend it to anyone still learning this concept.
+-(https://developer.mozilla.org/en-US/docs/MDN/Tutorials#html_tutorials) This is MDN web doccuments, i used it to better understand the bassics of basics of HTML & CSS with other tutorials n youtube as i follow along and write code. I encourage newbies to checkout the MDN docs for reference and basic tutorials.
 
-**Note: Delete this note and replace the list above with resources that helped you during the challenge. These could come in handy for anyone viewing your solution or for yourself when you look back on this project in the future.**
+- (https://www.frontendmentor.io/articles/ai-coding-assistants-for-beginners) - This is an amazing article which helped me understand modern day approach to coding written by Matt studdert from frontend mentor platform. You have to own up about using AI but it has to be your collaborator not a vending machince for code. Great write up.
 
 ### AI Collaboration
 
-Describe how you used AI tools (if any) during this project. This helps demonstrate your ability to work effectively with AI assistants.
-
-- What tools did you use (e.g., ChatGPT, Claude, GitHub Copilot)?
-- How did you use them (e.g., debugging, generating boilerplate, brainstorming solutions)?
-- What worked well? What didn't?
-
-**Note: Delete this note and the content above if you didn't use AI, or replace with your own experience.**
+I used chatgpt as a collaborator and as a learning assitant throughout this project.Rather than asking it to genertae the solutions and give me blogs of code,i used it to undertand HTML and CSS concepts such as CSS BOX model, flex box, respomsive images, dev tools,The expalaination helped me understand why certain techniques were used so that i could implement and the process.
 
 ## Author
 
-- Website - [Mbah Fabrice Abanda](https://www.your-site.com)
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
-- Twitter - [@yourusername](https://www.twitter.com/yourusername)
-
-**Note: Delete this note and add/remove/edit lines above based on what links you'd like to share.**
+- Website - ( https://mbah-create.github.io/qr-code-component/)
+- Frontend Mentor - [mbah-create](https://www.frontendmentor.io/profile/mbah-create)
+- LinkedIn - [mbah fabrice](https://www.linkedin.com/in/mbah-fabrice-93849a379)
